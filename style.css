@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    background: linear-gradient(145deg, #03030f 0%, #0a0a2a 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', 'Courier New', 'Press Start 2P', monospace;
+    padding: 20px;
+}
+
+/* Game container dengan efek retro */
+.game-container {
+    border-radius: 32px;
+    box-shadow: 0 25px 40px rgba(0, 0, 0, 0.5), inset 0 0 0 2px rgba(255, 255, 255, 0.1);
+    overflow: hidden;
+    transition: all 0.2s ease;
+}
+
+canvas {
+    display: block;
+    margin: 0 auto;
+    cursor: none;
+}
+
+/* Custom cursor untuk desktop */
+@media (min-width: 768px) {
+    canvas:hover {
+        cursor: crosshair;
+    }
+}
+
+/* Info panel sederhana di luar canvas (opsional) */
+.controls-tip {
+    text-align: center;
+    margin-top: 20px;
+    color: #b8e1ff;
+    font-family: monospace;
+    font-size: 0.9rem;
+    background: rgba(0,0,0,0.6);
+    display: inline-block;
+    padding: 6px 18px;
+    border-radius: 40px;
+    backdrop-filter: blur(4px);
+    letter-spacing: 1px;
+}
+
+.controls-tip i {
+    font-style: normal;
+    display: inline-block;
+    margin: 0 6px;
+}
+
+body {
+    flex-direction: column;
+}
+
+.credit {
+    margin-top: 18px;
+    color: #4f7ea0;
+    font-size: 12px;
+    font-family: monospace;
+}
+
+/* Animasi untuk button hover */
+.button-hover {
+    transition: transform 0.2s ease;
+}
+
+.button-hover:hover {
+    transform: scale(1.05);
+}
